@@ -28,7 +28,7 @@ For now, I'm an (O(n^2)) and (O(n!)) enjoyer 😂 Still got a lot to learn, and 
 
 I’ll be changing my GitHub profile picture based on 5-cost champions in TeamFight Tactics for every new set released. 🎮✨
 
-Currently : Ashe [Blossom, Hunter] - Set 18
+Currently : Zeri [Goth, Swiftstriker] - Set 19
 
 ---
 
